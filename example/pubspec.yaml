@@ -1,0 +1,19 @@
+name: crisp_dialog_example
+description: Example app showcasing crisp_dialog usage.
+publish_to: 'none'
+
+environment:
+  sdk: ^3.10.8
+
+flutter:
+  uses-material-design: true
+
+dependencies:
+  flutter:
+    sdk: flutter
+  crisp_dialog:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter

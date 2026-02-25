@@ -1,0 +1,19 @@
+name: crisp_dialog
+description: Production-grade Flutter dialogs with async-aware buttons, design-system theming, and a composable API.
+version: 0.1.0
+homepage: https://github.com/crisp-dialog/crisp_dialog
+
+environment:
+  sdk: ^3.10.8
+
+flutter:
+  uses-material-design: true
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
